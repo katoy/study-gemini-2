@@ -1,25 +1,36 @@
-# Dependencies
+# 依存関係
 node_modules/
 .npm-cache/
 .eslintcache
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
 
-# Production
+# 本番ビルド
 dist/
 dist-ssr/
 *.local
+build/
 
-# Tests
+# テスト関連
 coverage/
 __snapshots__/
+*.lcov
+.nyc_output/
 
-# Environments
+# スクリーンショット・ローカルテストデータ
+screenshots/
+*.screenshot.*
+memo.txt
+
+# 環境変数
 .env
 .env.local
 .env.development.local
 .env.test.local
 .env.production.local
 
-# Logs
+# ログファイル
 logs/
 *.log
 npm-debug.log*
@@ -28,22 +39,47 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-# Editor / OS
+# エディタ・IDE
 .vscode/*
 !.vscode/extensions.json
 .idea/
+.idea_modules/
+*.iml
+.netbeans/
+
+# OS 固有
 .DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+desktop.ini
+
+# エディタ一時ファイル
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
+*.swp
+*.swo
+*~
+.bak
+
+# パッチ・差分
 *.patch
 *.diff
 
 # TypeScript
 *.tsbuildinfo
+.tsbuild/
 
-# Build tools
+# ビルドツール
 .vite/
 .turbo/
+.cache/
+
+# その他のローカル開発
+.DS_Store
+.env.*.local
+.history/
+.vscode-test/
