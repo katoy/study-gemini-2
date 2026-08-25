@@ -2,7 +2,7 @@ import { render, screen, act, fireEvent } from '@testing-library/react';
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import App from './App';
 
-// AudioContextのモック
+// AudioContext のモック
 class MockAudioContext {
     state = 'suspended';
     currentTime = 0;
@@ -58,7 +58,7 @@ describe('Pomodoro Timer (App)', () => {
         fireEvent.click(startButton);
         expect(screen.getByText('一時停止')).toBeInTheDocument();
 
-        // 10秒進める (100ms周期のtickを100回)
+        // 10 秒進める (100ms 周期の tick を 100 回)
         act(() => {
             vi.advanceTimersByTime(10000);
         });

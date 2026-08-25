@@ -176,6 +176,15 @@ const TimerSettings = ({
   </Box>
 );
 
+// --- Helper Functions ---
+
+/**
+ * モードと時間設定に基づいて秒数を計算する
+ */
+const calculateTotalSeconds = (mode: 'work' | 'break', workTime: number, breakTime: number): number => {
+  return (mode === 'work' ? workTime : breakTime) * 60;
+};
+
 // --- Custom Hooks ---
 
 /**
@@ -193,7 +202,7 @@ function useTimer() {
   const remainingAtStartRef = useRef<number>(25 * 60);
   const audioContextRef = useRef<AudioContext | null>(null);
 
-  const totalSeconds = useMemo(() => (mode === 'work' ? workTime : breakTime) * 60, [mode, workTime, breakTime]);
+  const totalSeconds = useMemo(() => calculateTotalSeconds(mode, workTime, breakTime), [mode, workTime, breakTime]);
 
   const initAudio = useCallback(() => {
     if (!audioContextRef.current) {
@@ -249,7 +258,7 @@ function useTimer() {
           playSound();
           clearInterval(intervalId);
         }
-      }, 100); // 100ms周期でチェックすることで1秒のズレを最小化
+      }, 100); // 100ms 周期でチェックすることで 1 秒のズレを最小化
     }
     return () => {
       if (intervalId) clearInterval(intervalId);
@@ -257,7 +266,7 @@ function useTimer() {
   }, [isActive, playSound, timeLeft]);
 
   const toggleTimer = () => {
-    initAudio(); // ユーザー操作時にAudioContextを初期化/再開（ブラウザポリシー対策）
+    initAudio(); // ユーザー操作時に AudioContext を初期化/再開（ブラウザポリシー対策）
     setIsActive(prev => !prev);
   };
 
@@ -269,7 +278,7 @@ function useTimer() {
   const handleModeChange = (newMode: 'work' | 'break') => {
     setMode(newMode);
     setIsActive(false);
-    const newTotal = (newMode === 'work' ? workTime : breakTime) * 60;
+    const newTotal = calculateTotalSeconds(newMode, workTime, breakTime);
     setTimeLeft(newTotal);
   };
 
