@@ -1,0 +1,286 @@
+{
+  "$schema": "https://design-tokens.org/schema.json",
+  "primitive": {
+    "color": {
+      "gray": {
+        "50": { "$value": "#FFFFFF", "$type": "color", "$description": "White background" },
+        "100": { "$value": "#F8FAFC", "$type": "color", "$description": "Light surface" },
+        "200": { "$value": "#F1F5F9", "$type": "color", "$description": "Surface" },
+        "300": { "$value": "#E2E8F0", "$type": "color", "$description": "Border" },
+        "400": { "$value": "#CBD5E1", "$type": "color", "$description": "Divider" },
+        "500": { "$value": "#94A3B8", "$type": "color", "$description": "Placeholder" },
+        "600": { "$value": "#64748B", "$type": "color", "$description": "Secondary text" },
+        "700": { "$value": "#475569", "$type": "color", "$description": "Muted text" },
+        "800": { "$value": "#1E293B", "$type": "color", "$description": "Dark text" },
+        "900": { "$value": "#0F172A", "$type": "color", "$description": "Primary text" },
+        "950": { "$value": "#020617", "$type": "color", "$description": "Almost black" }
+      },
+      "blue": {
+        "50": { "$value": "#EFF6FF", "$type": "color", "$description": "Very light blue" },
+        "100": { "$value": "#DBEAFE", "$type": "color", "$description": "Light blue" },
+        "400": { "$value": "#60A5FA", "$type": "color", "$description": "Soft blue" },
+        "500": { "$value": "#3B82F6", "$type": "color", "$description": "K-timer primary" },
+        "600": { "$value": "#2563EB", "$type": "color", "$description": "Primary hover" },
+        "700": { "$value": "#1D4ED8", "$type": "color", "$description": "Primary dark" },
+        "800": { "$value": "#1E40AF", "$type": "color", "$description": "Primary very dark" }
+      },
+      "green": {
+        "50": { "$value": "#F0FDF4", "$type": "color", "$description": "Very light green" },
+        "100": { "$value": "#DCFCE7", "$type": "color", "$description": "Light green" },
+        "500": { "$value": "#22C55E", "$type": "color", "$description": "Success light" },
+        "600": { "$value": "#16A34A", "$type": "color", "$description": "Success" },
+        "700": { "$value": "#15803D", "$type": "color", "$description": "Success dark" }
+      },
+      "emerald": {
+        "500": { "$value": "#10B981", "$type": "color", "$description": "K-timer success/growth" },
+        "600": { "$value": "#059669", "$type": "color", "$description": "Emerald dark" },
+        "700": { "$value": "#047857", "$type": "color", "$description": "Emerald very dark" }
+      },
+      "amber": {
+        "400": { "$value": "#FBBF24", "$type": "color", "$description": "Soft amber" },
+        "500": { "$value": "#F59E0B", "$type": "color", "$description": "K-timer warning/accent" },
+        "600": { "$value": "#D97706", "$type": "color", "$description": "Amber dark" },
+        "700": { "$value": "#B45309", "$type": "color", "$description": "Amber very dark" }
+      },
+      "purple": {
+        "500": { "$value": "#8B5CF6", "$type": "color", "$description": "K-timer focus mode" },
+        "600": { "$value": "#7C3AED", "$type": "color", "$description": "Purple dark" },
+        "700": { "$value": "#6D28D9", "$type": "color", "$description": "Purple very dark" }
+      },
+      "red": {
+        "500": { "$value": "#EF4444", "$type": "color", "$description": "Error light" },
+        "600": { "$value": "#DC2626", "$type": "color", "$description": "Error" },
+        "700": { "$value": "#B91C1C", "$type": "color", "$description": "Error dark" }
+      },
+      "cyan": {
+        "500": { "$value": "#06B6D4", "$type": "color", "$description": "Info" },
+        "600": { "$value": "#0891B2", "$type": "color", "$description": "Info dark" }
+      },
+      "white": { "$value": "#FFFFFF", "$type": "color", "$description": "Pure white" },
+      "black": { "$value": "#000000", "$type": "color", "$description": "Pure black" }
+    },
+    "spacing": {
+      "0": { "$value": "0", "$type": "dimension", "$description": "No space" },
+      "1": { "$value": "0.25rem", "$type": "dimension", "$description": "4px" },
+      "2": { "$value": "0.5rem", "$type": "dimension", "$description": "8px" },
+      "3": { "$value": "0.75rem", "$type": "dimension", "$description": "12px" },
+      "4": { "$value": "1rem", "$type": "dimension", "$description": "16px - standard" },
+      "5": { "$value": "1.25rem", "$type": "dimension", "$description": "20px" },
+      "6": { "$value": "1.5rem", "$type": "dimension", "$description": "24px" },
+      "8": { "$value": "2rem", "$type": "dimension", "$description": "32px" },
+      "10": { "$value": "2.5rem", "$type": "dimension", "$description": "40px" },
+      "12": { "$value": "3rem", "$type": "dimension", "$description": "48px" },
+      "16": { "$value": "4rem", "$type": "dimension", "$description": "64px" }
+    },
+    "fontSize": {
+      "xs": { "$value": "0.75rem", "$type": "dimension", "$description": "12px" },
+      "sm": { "$value": "0.875rem", "$type": "dimension", "$description": "14px" },
+      "base": { "$value": "1rem", "$type": "dimension", "$description": "16px" },
+      "lg": { "$value": "1.125rem", "$type": "dimension", "$description": "18px" },
+      "xl": { "$value": "1.25rem", "$type": "dimension", "$description": "20px" },
+      "2xl": { "$value": "1.5rem", "$type": "dimension", "$description": "24px" },
+      "3xl": { "$value": "1.875rem", "$type": "dimension", "$description": "30px" },
+      "4xl": { "$value": "2.25rem", "$type": "dimension", "$description": "36px" },
+      "5xl": { "$value": "3rem", "$type": "dimension", "$description": "48px" },
+      "6xl": { "$value": "3.75rem", "$type": "dimension", "$description": "60px" },
+      "timer": { "$value": "4rem", "$type": "dimension", "$description": "64px - timer display" }
+    },
+    "fontWeight": {
+      "400": { "$value": "400", "$type": "string", "$description": "Regular" },
+      "500": { "$value": "500", "$type": "string", "$description": "Medium" },
+      "600": { "$value": "600", "$type": "string", "$description": "Semibold" },
+      "700": { "$value": "700", "$type": "string", "$description": "Bold" }
+    },
+    "lineHeight": {
+      "tight": { "$value": "1.1", "$type": "string", "$description": "Tight" },
+      "snug": { "$value": "1.2", "$type": "string", "$description": "Snug" },
+      "normal": { "$value": "1.5", "$type": "string", "$description": "Normal" },
+      "relaxed": { "$value": "1.6", "$type": "string", "$description": "Relaxed" },
+      "loose": { "$value": "1.75", "$type": "string", "$description": "Loose" }
+    },
+    "radius": {
+      "none": { "$value": "0", "$type": "dimension", "$description": "No radius" },
+      "sm": { "$value": "0.125rem", "$type": "dimension", "$description": "2px" },
+      "default": { "$value": "0.25rem", "$type": "dimension", "$description": "4px" },
+      "md": { "$value": "0.5rem", "$type": "dimension", "$description": "8px" },
+      "lg": { "$value": "0.75rem", "$type": "dimension", "$description": "12px" },
+      "xl": { "$value": "1rem", "$type": "dimension", "$description": "16px" },
+      "full": { "$value": "9999px", "$type": "dimension", "$description": "Pill/circle" }
+    },
+    "shadow": {
+      "none": { "$value": "none", "$type": "shadow", "$description": "No shadow" },
+      "sm": { "$value": "0 1px 2px 0 rgb(0 0 0 / 0.05)", "$type": "shadow", "$description": "Subtle shadow" },
+      "default": { "$value": "0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1)", "$type": "shadow", "$description": "Standard shadow" },
+      "md": { "$value": "0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1)", "$type": "shadow", "$description": "Medium shadow" },
+      "lg": { "$value": "0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)", "$type": "shadow", "$description": "Large shadow" },
+      "xl": { "$value": "0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1)", "$type": "shadow", "$description": "Extra large shadow" }
+    },
+    "duration": {
+      "fast": { "$value": "150ms", "$type": "duration", "$description": "Fast transitions" },
+      "normal": { "$value": "200ms", "$type": "duration", "$description": "Normal transitions" },
+      "slow": { "$value": "300ms", "$type": "duration", "$description": "Slow transitions" },
+      "slower": { "$value": "500ms", "$type": "duration", "$description": "Slower transitions" }
+    }
+  },
+  "semantic": {
+    "color": {
+      "background": { "$value": "{primitive.color.gray.50}", "$type": "color", "$description": "Page background" },
+      "background-alt": { "$value": "{primitive.color.gray.100}", "$type": "color", "$description": "Alternate background" },
+      "foreground": { "$value": "{primitive.color.gray.900}", "$type": "color", "$description": "Primary text" },
+      "foreground-secondary": { "$value": "{primitive.color.gray.600}", "$type": "color", "$description": "Secondary text" },
+      "foreground-muted": { "$value": "{primitive.color.gray.500}", "$type": "color", "$description": "Muted text" },
+      "primary": { "$value": "{primitive.color.blue.500}", "$type": "color", "$description": "K-timer primary blue" },
+      "primary-hover": { "$value": "{primitive.color.blue.600}", "$type": "color", "$description": "Primary on hover" },
+      "primary-active": { "$value": "{primitive.color.blue.700}", "$type": "color", "$description": "Primary on active" },
+      "primary-dark": { "$value": "{primitive.color.blue.800}", "$type": "color", "$description": "Primary dark variant" },
+      "primary-foreground": { "$value": "{primitive.color.white}", "$type": "color", "$description": "Text on primary" },
+      "success": { "$value": "{primitive.color.emerald.500}", "$type": "color", "$description": "Success state" },
+      "success-hover": { "$value": "{primitive.color.emerald.600}", "$type": "color", "$description": "Success on hover" },
+      "success-foreground": { "$value": "{primitive.color.white}", "$type": "color", "$description": "Text on success" },
+      "warning": { "$value": "{primitive.color.amber.500}", "$type": "color", "$description": "Warning/attention" },
+      "warning-hover": { "$value": "{primitive.color.amber.600}", "$type": "color", "$description": "Warning on hover" },
+      "warning-foreground": { "$value": "{primitive.color.white}", "$type": "color", "$description": "Text on warning" },
+      "error": { "$value": "{primitive.color.red.500}", "$type": "color", "$description": "Error state" },
+      "error-hover": { "$value": "{primitive.color.red.600}", "$type": "color", "$description": "Error on hover" },
+      "error-foreground": { "$value": "{primitive.color.white}", "$type": "color", "$description": "Text on error" },
+      "info": { "$value": "{primitive.color.cyan.500}", "$type": "color", "$description": "Info state" },
+      "info-hover": { "$value": "{primitive.color.cyan.600}", "$type": "color", "$description": "Info on hover" },
+      "info-foreground": { "$value": "{primitive.color.white}", "$type": "color", "$description": "Text on info" },
+      "focus": { "$value": "{primitive.color.purple.500}", "$type": "color", "$description": "Focus mode color" },
+      "focus-hover": { "$value": "{primitive.color.purple.600}", "$type": "color", "$description": "Focus on hover" },
+      "focus-foreground": { "$value": "{primitive.color.white}", "$type": "color", "$description": "Text on focus" },
+      "secondary": { "$value": "{primitive.color.gray.200}", "$type": "color", "$description": "Secondary background" },
+      "secondary-foreground": { "$value": "{primitive.color.gray.900}", "$type": "color", "$description": "Text on secondary" },
+      "muted": { "$value": "{primitive.color.gray.200}", "$type": "color", "$description": "Muted background" },
+      "muted-foreground": { "$value": "{primitive.color.gray.600}", "$type": "color", "$description": "Muted text" },
+      "border": { "$value": "{primitive.color.gray.300}", "$type": "color", "$description": "Border color" },
+      "ring": { "$value": "{primitive.color.blue.500}", "$type": "color", "$description": "Focus ring" },
+      "ring-hover": { "$value": "{primitive.color.blue.600}", "$type": "color", "$description": "Focus ring on hover" }
+    },
+    "spacing": {
+      "component": { "$value": "{primitive.spacing.4}", "$type": "dimension", "$description": "Internal component spacing" },
+      "section": { "$value": "{primitive.spacing.8}", "$type": "dimension", "$description": "Section spacing" },
+      "page": { "$value": "{primitive.spacing.12}", "$type": "dimension", "$description": "Page-level spacing" }
+    },
+    "typography": {
+      "font-heading": { "$value": "'Poppins', system-ui, -apple-system, sans-serif", "$type": "string", "$description": "Heading font" },
+      "font-body": { "$value": "'Inter', system-ui, -apple-system, sans-serif", "$type": "string", "$description": "Body font" },
+      "font-mono": { "$value": "'JetBrains Mono', 'Fira Code', monospace", "$type": "string", "$description": "Monospace font for timer" }
+    }
+  },
+  "component": {
+    "button": {
+      "primary": {
+        "bg": { "$value": "{semantic.color.primary}", "$type": "color", "$description": "Primary button background" },
+        "fg": { "$value": "{semantic.color.primary-foreground}", "$type": "color", "$description": "Primary button text" },
+        "hover-bg": { "$value": "{semantic.color.primary-hover}", "$type": "color", "$description": "Primary button hover" },
+        "active-bg": { "$value": "{semantic.color.primary-active}", "$type": "color", "$description": "Primary button active" },
+        "padding-x": { "$value": "{primitive.spacing.4}", "$type": "dimension", "$description": "Horizontal padding" },
+        "padding-y": { "$value": "{primitive.spacing.2}", "$type": "dimension", "$description": "Vertical padding" },
+        "radius": { "$value": "{primitive.radius.md}", "$type": "dimension", "$description": "Border radius" },
+        "font-size": { "$value": "{primitive.fontSize.base}", "$type": "dimension", "$description": "Font size" },
+        "font-weight": { "$value": "{primitive.fontWeight.600}", "$type": "string", "$description": "Font weight" }
+      },
+      "secondary": {
+        "bg": { "$value": "transparent", "$type": "color", "$description": "Secondary button background" },
+        "border": { "$value": "{semantic.color.primary}", "$type": "color", "$description": "Secondary button border" },
+        "fg": { "$value": "{semantic.color.primary}", "$type": "color", "$description": "Secondary button text" },
+        "hover-bg": { "$value": "{primitive.color.blue.50}", "$type": "color", "$description": "Secondary hover background" },
+        "hover-border": { "$value": "{semantic.color.primary-hover}", "$type": "color", "$description": "Secondary hover border" },
+        "padding-x": { "$value": "{primitive.spacing.4}", "$type": "dimension", "$description": "Horizontal padding" },
+        "padding-y": { "$value": "{primitive.spacing.2}", "$type": "dimension", "$description": "Vertical padding" },
+        "radius": { "$value": "{primitive.radius.md}", "$type": "dimension", "$description": "Border radius" }
+      },
+      "success": {
+        "bg": { "$value": "{semantic.color.success}", "$type": "color", "$description": "Success button background" },
+        "fg": { "$value": "{semantic.color.success-foreground}", "$type": "color", "$description": "Success button text" },
+        "hover-bg": { "$value": "{semantic.color.success-hover}", "$type": "color", "$description": "Success button hover" }
+      },
+      "warning": {
+        "bg": { "$value": "{semantic.color.warning}", "$type": "color", "$description": "Warning button background" },
+        "fg": { "$value": "{semantic.color.warning-foreground}", "$type": "color", "$description": "Warning button text" },
+        "hover-bg": { "$value": "{semantic.color.warning-hover}", "$type": "color", "$description": "Warning button hover" }
+      },
+      "disabled": {
+        "bg": { "$value": "{primitive.color.gray.200}", "$type": "color", "$description": "Disabled button background" },
+        "fg": { "$value": "{semantic.color.muted-foreground}", "$type": "color", "$description": "Disabled button text" }
+      }
+    },
+    "input": {
+      "bg": { "$value": "{semantic.color.background}", "$type": "color", "$description": "Input background" },
+      "border": { "$value": "{semantic.color.border}", "$type": "color", "$description": "Input border" },
+      "border-hover": { "$value": "{primitive.color.gray.400}", "$type": "color", "$description": "Input hover border" },
+      "border-focus": { "$value": "{semantic.color.ring}", "$type": "color", "$description": "Input focus border" },
+      "ring-focus": { "$value": "0 0 0 3px rgb({primitive.color.blue.500} / 0.1)", "$type": "shadow", "$description": "Input focus ring" },
+      "padding-x": { "$value": "{primitive.spacing.3}", "$type": "dimension", "$description": "Horizontal padding" },
+      "padding-y": { "$value": "{primitive.spacing.2}", "$type": "dimension", "$description": "Vertical padding" },
+      "radius": { "$value": "{primitive.radius.md}", "$type": "dimension", "$description": "Border radius" },
+      "font-size": { "$value": "{primitive.fontSize.base}", "$type": "dimension", "$description": "Font size" },
+      "fg": { "$value": "{semantic.color.foreground}", "$type": "color", "$description": "Text color" },
+      "placeholder": { "$value": "{semantic.color.foreground-muted}", "$type": "color", "$description": "Placeholder color" }
+    },
+    "card": {
+      "bg": { "$value": "{semantic.color.background}", "$type": "color", "$description": "Card background" },
+      "border": { "$value": "{semantic.color.border}", "$type": "color", "$description": "Card border" },
+      "shadow": { "$value": "{primitive.shadow.default}", "$type": "shadow", "$description": "Card shadow" },
+      "padding": { "$value": "{primitive.spacing.6}", "$type": "dimension", "$description": "Card padding" },
+      "radius": { "$value": "{primitive.radius.lg}", "$type": "dimension", "$description": "Card border radius" }
+    },
+    "timer": {
+      "display": {
+        "font-size": { "$value": "{primitive.fontSize.timer}", "$type": "dimension", "$description": "Timer large display" },
+        "font-family": { "$value": "{semantic.typography.font-mono}", "$type": "string", "$description": "Monospace font" },
+        "color": { "$value": "{semantic.color.primary}", "$type": "color", "$description": "Timer text color" },
+        "font-weight": { "$value": "{primitive.fontWeight.600}", "$type": "string", "$description": "Bold for emphasis" }
+      },
+      "progress-bar": {
+        "height": { "$value": "0.25rem", "$type": "dimension", "$description": "Progress bar height" },
+        "radius": { "$value": "{primitive.radius.full}", "$type": "dimension", "$description": "Rounded progress" }
+      },
+      "active": {
+        "progress-bg": { "$value": "{semantic.color.primary}", "$type": "color", "$description": "Active session progress" }
+      },
+      "break": {
+        "progress-bg": { "$value": "{semantic.color.warning}", "$type": "color", "$description": "Break session progress" }
+      },
+      "completed": {
+        "progress-bg": { "$value": "{semantic.color.success}", "$type": "color", "$description": "Completed session progress" }
+      }
+    },
+    "notification": {
+      "padding": { "$value": "{primitive.spacing.4}", "$type": "dimension", "$description": "Notification padding" },
+      "radius": { "$value": "{primitive.radius.md}", "$type": "dimension", "$description": "Notification radius" },
+      "shadow": { "$value": "{primitive.shadow.lg}", "$type": "shadow", "$description": "Notification shadow" },
+      "success": {
+        "bg": { "$value": "{primitive.color.green.50}", "$type": "color", "$description": "Success notification background" },
+        "border": { "$value": "{semantic.color.success}", "$type": "color", "$description": "Success notification border" },
+        "fg": { "$value": "{primitive.color.green.700}", "$type": "color", "$description": "Success notification text" }
+      },
+      "warning": {
+        "bg": { "$value": "rgb({primitive.color.amber.500} / 0.05)", "$type": "color", "$description": "Warning notification background" },
+        "border": { "$value": "{semantic.color.warning}", "$type": "color", "$description": "Warning notification border" },
+        "fg": { "$value": "{primitive.color.amber.700}", "$type": "color", "$description": "Warning notification text" }
+      },
+      "error": {
+        "bg": { "$value": "rgb({primitive.color.red.500} / 0.05)", "$type": "color", "$description": "Error notification background" },
+        "border": { "$value": "{semantic.color.error}", "$type": "color", "$description": "Error notification border" },
+        "fg": { "$value": "{primitive.color.red.700}", "$type": "color", "$description": "Error notification text" }
+      }
+    }
+  },
+  "dark": {
+    "semantic": {
+      "color": {
+        "background": { "$value": "{primitive.color.gray.950}", "$type": "color", "$description": "Dark background" },
+        "background-alt": { "$value": "{primitive.color.gray.900}", "$type": "color", "$description": "Dark alternate background" },
+        "foreground": { "$value": "{primitive.color.gray.50}", "$type": "color", "$description": "Dark foreground text" },
+        "foreground-secondary": { "$value": "{primitive.color.gray.400}", "$type": "color", "$description": "Dark secondary text" },
+        "foreground-muted": { "$value": "{primitive.color.gray.500}", "$type": "color", "$description": "Dark muted text" },
+        "secondary": { "$value": "{primitive.color.gray.800}", "$type": "color", "$description": "Dark secondary" },
+        "muted": { "$value": "{primitive.color.gray.800}", "$type": "color", "$description": "Dark muted" },
+        "muted-foreground": { "$value": "{primitive.color.gray.400}", "$type": "color", "$description": "Dark muted foreground" },
+        "border": { "$value": "{primitive.color.gray.700}", "$type": "color", "$description": "Dark border" }
+      }
+    }
+  }
+}
