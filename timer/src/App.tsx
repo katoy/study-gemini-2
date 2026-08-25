@@ -15,15 +15,154 @@ import {
 } from '@mui/material';
 import { PlayArrow, Pause, Refresh } from '@mui/icons-material';
 
-// --- Theme ---
-const darkTheme = createTheme({
+// --- Theme (K-timer Design System) ---
+const ktimerTheme = createTheme({
   palette: {
     mode: 'dark',
-    primary: { main: '#90caf9' },
-    secondary: { main: '#f48fb1' },
-    background: { default: '#121212', paper: '#1e1e1e' },
+    primary: {
+      main: '#3B82F6',      // K-timer Blue
+      light: '#60A5FA',
+      dark: '#1E40AF',
+      contrastText: '#FFFFFF',
+    },
+    secondary: {
+      main: '#8B5CF6',      // Focus Purple
+      light: '#A78BFA',
+      dark: '#6D28D9',
+      contrastText: '#FFFFFF',
+    },
+    success: {
+      main: '#10B981',      // Emerald Green
+      light: '#6EE7B7',
+      dark: '#047857',
+      contrastText: '#FFFFFF',
+    },
+    warning: {
+      main: '#F59E0B',      // Amber
+      light: '#FCD34D',
+      dark: '#B45309',
+      contrastText: '#FFFFFF',
+    },
+    error: {
+      main: '#EF4444',      // Red
+      light: '#FCA5A5',
+      dark: '#B91C1C',
+      contrastText: '#FFFFFF',
+    },
+    info: {
+      main: '#06B6D4',      // Cyan
+      light: '#22D3EE',
+      dark: '#0891B2',
+      contrastText: '#FFFFFF',
+    },
+    background: {
+      default: '#0F172A',   // Dark gray
+      paper: '#1E293B',     // Slightly lighter
+    },
+    text: {
+      primary: '#F1F5F9',
+      secondary: '#CBD5E1',
+    },
   },
-  shape: { borderRadius: 16 },
+  typography: {
+    fontFamily: '"Inter", "Poppins", system-ui, -apple-system, sans-serif',
+    h1: {
+      fontSize: '3.75rem',
+      fontWeight: 700,
+      lineHeight: 1.1,
+      fontFamily: '"Poppins", system-ui, -apple-system, sans-serif',
+    },
+    h2: {
+      fontSize: '3rem',
+      fontWeight: 700,
+      lineHeight: 1.2,
+      fontFamily: '"Poppins", system-ui, -apple-system, sans-serif',
+    },
+    h3: {
+      fontSize: '1.875rem',
+      fontWeight: 600,
+      lineHeight: 1.3,
+      fontFamily: '"Poppins", system-ui, -apple-system, sans-serif',
+    },
+    h4: {
+      fontSize: '1.5rem',
+      fontWeight: 600,
+      lineHeight: 1.35,
+      fontFamily: '"Poppins", system-ui, -apple-system, sans-serif',
+    },
+    body1: {
+      fontSize: '1rem',
+      fontWeight: 400,
+      lineHeight: 1.5,
+    },
+    body2: {
+      fontSize: '0.875rem',
+      fontWeight: 400,
+      lineHeight: 1.5,
+    },
+    button: {
+      fontSize: '1rem',
+      fontWeight: 600,
+      textTransform: 'none',
+      letterSpacing: '0.5px',
+    },
+  },
+  shape: {
+    borderRadius: 8,
+  },
+  components: {
+    MuiButton: {
+      styleOverrides: {
+        root: {
+          textTransform: 'none',
+          fontWeight: 600,
+          borderRadius: '8px',
+          transition: 'all 0.2s ease-in-out',
+          '&:hover': {
+            transform: 'translateY(-2px)',
+            boxShadow: '0 10px 15px -3px rgb(0 0 0 / 0.1)',
+          },
+        },
+        contained: {
+          boxShadow: '0 4px 6px -1px rgb(0 0 0 / 0.1)',
+        },
+      },
+    },
+    MuiCard: {
+      styleOverrides: {
+        root: {
+          backgroundColor: '#1E293B',
+          border: '1px solid rgba(71, 85, 105, 0.2)',
+          boxShadow: '0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)',
+        },
+      },
+    },
+    MuiTextField: {
+      styleOverrides: {
+        root: {
+          '& .MuiOutlinedInput-root': {
+            backgroundColor: 'rgba(15, 23, 42, 0.5)',
+            borderRadius: '8px',
+            '&:hover fieldset': {
+              borderColor: '#3B82F6',
+            },
+          },
+        },
+      },
+    },
+    MuiIconButton: {
+      styleOverrides: {
+        root: {
+          color: '#CBD5E1',
+          transition: 'all 0.2s ease-in-out',
+          '&:hover': {
+            color: '#3B82F6',
+            backgroundColor: 'rgba(59, 130, 246, 0.1)',
+          },
+        },
+      },
+    },
+  },
 });
 
 // --- Constants ---
@@ -326,7 +465,7 @@ function App() {
   } = useTimer();
 
   return (
-    <ThemeProvider theme={darkTheme}>
+    <ThemeProvider theme={ktimerTheme}>
       <CssBaseline />
       <Box sx={{
         minHeight: '100vh',
@@ -334,7 +473,7 @@ function App() {
         justifyContent: 'center',
         alignItems: 'center',
         bgcolor: 'background.default',
-        background: 'radial-gradient(circle at center, #1e1e1e 0%, #121212 100%)',
+        background: 'radial-gradient(circle at center, #1E293B 0%, #0F172A 100%)',
         p: 2
       }}>
         <Card sx={{
